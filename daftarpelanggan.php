@@ -1,6 +1,14 @@
 <?php
 include "integrasidatabase.php";
 
+session_start(); 
+
+if ($_SESSION['role'] == 'admin') {
+    $dashboard = 'dashboardadmin.php';
+} else if ($_SESSION['role'] == 'kasir') {
+    $dashboard = 'dashboardkasir.php';
+} 
+
 if (isset($_POST['simpan'])) {
     $nama   = mysqli_real_escape_string($koneksi, $_POST['nama_pelanggan']);
     $alamat = mysqli_real_escape_string($koneksi, $_POST['alamat_pelanggan']);
@@ -63,7 +71,7 @@ $data_pelanggan = mysqli_query($koneksi, "SELECT * FROM tb_pelanggan ORDER BY id
             <?php if (isset($pesan)) echo $pesan; ?>
 
             <div class="mt-3 text-center">
-              <a href="dashboard.php" class="btn btn-outline-secondary btn-sm">⬅ Kembali ke Dashboard</a>
+              <a href="<?= $dashboard ?>" class="btn btn-outline-secondary btn-sm">⬅ Kembali ke Dashboard</a>
             </div>
           </div>
         </div>

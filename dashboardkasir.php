@@ -40,7 +40,7 @@ if (isset($_GET['logout'])) {
               </tr>
               <tr>
                 <td>
-                  <a href="penambahanproduk.php" class="btn btn-success rounded-pill w-100">Transaksi Penjualan</a>
+                  <a href="transaksipenjualan.php" class="btn btn-success rounded-pill w-100">Transaksi Penjualan</a>
                 </td>
               </tr>
             </table>

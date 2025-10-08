@@ -38,13 +38,13 @@ if (isset($_GET['logout'])) {
                 <td><a href="daftarpelanggan.php" class="btn btn-primary rounded-pill w-100">Daftar Pelanggan</a></td>
               </tr>
               <tr>
-                <td><a href="penambahanproduk.php" class="btn btn-success rounded-pill w-100">Transaksi Penjualan</a></td>
+                <td><a href="transaksipenjualan.php" class="btn btn-success rounded-pill w-100">Transaksi Penjualan</a></td>
               </tr>
               <tr>
                 <td><a href="detailpenjualan.php" class="btn btn-primary rounded-pill w-100">Stok Barang</a></td>
               </tr>
               <tr>
-                <td><a href="historypenjualan.php" class="btn btn-warning rounded-pill w-100">History Penjualan</a></td>
+                <td><a href="historypembelanjaan.php" class="btn btn-warning rounded-pill w-100">History Penjualan</a></td>
               </tr>
             </table>
           </div>
